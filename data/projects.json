@@ -1,0 +1,32 @@
+{
+	"projects": [
+	{
+		"title": "Auto AI",
+		"description": "AutoAI is a voice-controlled AI assistant designed to automate everyday computer tasks.",
+		"tech": ["Python", "OpenAI API"],
+		"github": "https://github.com/cyberhackshield/N.O.V.A_AI",
+		"demo": null
+	},
+	{
+		"title": "DNS Lookup Tool",
+		"description": " DNS enumeration tool with subdomain discovery, DNSSEC validation, and historical DNS record analysis.",
+		"tech": ["Python", "DNSPython", "Socket", "Asyncio"],
+		"github": "https://github.com/cyberhackshield/lDNS_LOOKUP",
+		"demo": null
+	},
+	{
+		"title": "Port Scanner Pro",
+		"description": "Multi-threaded asynchronous port scanner with service detection, OS fingerprinting, and vulnerability banner grabbing.",
+		"tech": ["Python", "Scapy", "Asyncio", "Nmap"],
+		"github": "https://github.com/cyberhackshield/",
+		"demo": null
+	},
+	{
+		"title": "Hash Cracker",
+		"description": "High-performance offline password hash cracker supporting MD5, SHA-256, bcrypt with rainbow table and dictionary attacks.",
+		"tech": ["Python", "Hashlib", "Multiprocessing", "Redis"],
+		"github": "https://github.com/cyberhackshield/hash-cracker",
+		"demo": null
+	}
+	]
+}

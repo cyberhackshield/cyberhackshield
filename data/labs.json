@@ -1,0 +1,19 @@
+{
+	"labs": [
+	{
+		"name": "Introduction to Cyber Security",
+		"category": "Basics",
+		"difficulty": "Easy",
+		"status": "completed",
+		"date": "2024-01-15"
+	},
+	{
+		"name": "Bounty Hacker",
+		"category": "Basics",
+		"difficulty": "Easy",
+		"status": "completed",
+		"date": "2024-01-15"
+	}
+	
+	]
+}

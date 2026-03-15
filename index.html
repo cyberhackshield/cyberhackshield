@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raushan Kushwaha | Cybersecurity Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="antialiased">
+<!-- Matrix Background -->
+<canvas id="matrix-canvas"></canvas>
+
+<!-- Scan Line Effect -->
+<div class="scan-line"></div>
+
+<!-- Navigation -->
+<nav class="fixed w-full z-50 nav-blur py-4 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto flex justify-between items-center">
+<a href="#" class="font-mono text-xl font-bold neon-text flex items-center gap-2">
+<i data-lucide="terminal" class="w-6 h-6"></i>
+<span class="hidden sm:inline">root@raushan:~#</span>
+<span class="sm:hidden">RK</span>
+</a>
+
+<!-- Desktop Menu -->
+<div class="hidden md:flex items-center gap-8 font-mono text-sm">
+<a href="#about" class="hover:text-[#00ff9c] transition-colors">./about</a>
+<a href="#skills" class="hover:text-[#00ff9c] transition-colors">./skills</a>
+<a href="#labs" class="hover:text-[#00ff9c] transition-colors">./labs</a>
+<a href="#projects" class="hover:text-[#00ff9c] transition-colors">./projects</a>
+<a href="#certificates" class="hover:text-[#00ff9c] transition-colors">./certs</a>
+<a href="#contact" class="hover:text-[#00ff9c] transition-colors">./contact</a>
+</div>
+
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-btn" class="md:hidden text-[#00ff9c] p-2">
+<i data-lucide="menu" class="w-6 h-6"></i>
+</button>
+</div>
+</nav>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="mobile-menu fixed inset-0 z-40 bg-[#0a0a0a] flex flex-col items-center justify-center gap-8 font-mono text-xl md:hidden">
+<button id="close-menu" class="absolute top-6 right-6 text-[#00ff9c]">
+<i data-lucide="x" class="w-8 h-8"></i>
+</button>
+<a href="#about" class="mobile-link hover:text-[#00ff9c] transition-colors">./about</a>
+<a href="#skills" class="mobile-link hover:text-[#00ff9c] transition-colors">./skills</a>
+<a href="#labs" class="mobile-link hover:text-[#00ff9c] transition-colors">./labs</a>
+<a href="#projects" class="mobile-link hover:text-[#00ff9c] transition-colors">./projects</a>
+<a href="#certificates" class="mobile-link hover:text-[#00ff9c] transition-colors">./certs</a>
+<a href="#contact" class="mobile-link hover:text-[#00ff9c] transition-colors">./contact</a>
+</div>
+
+<!-- Hero Section -->
+<section class="min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-20 pb-12">
+<div class="max-w-5xl mx-auto text-center">
+<div class="mb-6 inline-block px-4 py-2 rounded-full border border-[#00ff9c]/30 bg-[#00ff9c]/5 font-mono text-sm text-[#00ff9c]">
+<span class="animate-pulse">●</span> Available for Internships
+</div>
+
+<h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 font-mono">
+<span class="block text-white mb-2">Hi, I'm</span>
+<span class="glitch neon-text" data-text="Raushan Kushwaha">Raushan Kushwaha</span>
+</h1>
+
+<div class="h-8 sm:h-12 mb-8">
+<span id="typing-text" class="text-lg sm:text-xl md:text-2xl text-gray-400 font-mono typing-cursor"></span>
+</div>
+
+<p class="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed px-4">
+Computer Science student passionate about cybersecurity, ethical hacking, and building security tools. 
+Currently mastering penetration testing through hands-on labs and CTF challenges.
+</p>
+
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center px-4">
+<a href="#projects" class="btn-primary w-full sm:w-auto text-center rounded flex items-center justify-center gap-2">
+<i data-lucide="folder-open" class="w-5 h-5"></i>
+View Projects
+</a>
+<button onclick="downloadResume()" class="btn-secondary w-full sm:w-auto text-center rounded flex items-center justify-center gap-2">
+<i data-lucide="download" class="w-5 h-5"></i>
+Download Resume
+</button>
+</div>
+
+<div class="mt-16 flex justify-center gap-6 text-gray-500">
+<a href="https://github.com/cyberhackshield" target="_blank" class="hover:text-[#00ff9c] transition-colors transform hover:scale-110">
+<i data-lucide="github" class="w-6 h-6"></i>
+</a>
+<a href="https://www.linkedin.com/in/raushan-kushwaha-57a4b9324/" target="_blank" class="hover:text-[#00ff9c] transition-colors transform hover:scale-110">
+<i data-lucide="linkedin" class="w-6 h-6"></i>
+</a>
+<a href="https://tryhackme.com/p/raush9328" target="_blank" class="hover:text-[#00ff9c] transition-colors transform hover:scale-110">
+<i data-lucide="shield" class="w-6 h-6"></i>
+</a>
+<a href="mailto:cyber.hackshield418@gmail.com" class="hover:text-[#00ff9c] transition-colors transform hover:scale-110">
+<i data-lucide="mail" class="w-6 h-6"></i>
+</a>
+</div>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 px-4 sm:px-6 lg:px-8">
+<div class="max-w-6xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-12 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> About_Me
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<div class="terminal-window">
+<div class="terminal-header">
+<div class="terminal-dot bg-red-500"></div>
+<div class="terminal-dot bg-yellow-500"></div>
+<div class="terminal-dot bg-green-500"></div>
+<span class="ml-2 text-xs text-gray-500 font-mono">bash — 80x24</span>
+</div>
+<div class="terminal-content text-sm space-y-2">
+<div class="text-gray-500">$ whoami</div>
+<div class="text-[#00ff9c]">raushan_kushwaha</div>
+<div class="text-gray-500">$ cat background.txt</div>
+<div class="text-gray-300 leading-relaxed">
+Computer Science undergraduate with a passion for cybersecurity.<br>
+Currently learning ethical hacking and penetration testing.<br>
+Active practitioner on TryHackMe platform.<br>
+Interested in malware analysis and network security.
+</div>
+<div class="text-gray-500">$ ls skills/</div>
+<div class="text-[#00ff9c]">linux/ python/ networking/ security_tools/</div>
+<div class="text-gray-500">$ <span class="typing-cursor"></span></div>
+</div>
+</div>
+
+<div class="space-y-6">
+<div class="neon-box p-6 rounded-lg">
+<h3 class="text-xl font-bold mb-3 text-white flex items-center gap-2">
+<i data-lucide="graduation-cap" class="w-5 h-5 text-[#00ff9c]"></i>
+Education
+</h3>
+<p class="text-gray-400">B.Tech in Computer Science</p>
+<p class="text-sm text-gray-500">Specializing in Cybersecurity & Ethical Hacking</p>
+</div>
+
+<div class="neon-box p-6 rounded-lg">
+<h3 class="text-xl font-bold mb-3 text-white flex items-center gap-2">
+<i data-lucide="target" class="w-5 h-5 text-[#00ff9c]"></i>
+Current Focus
+</h3>
+<ul class="space-y-2 text-gray-400 text-sm">
+<li class="flex items-center gap-2">
+<span class="text-[#00ff9c]">›</span> Penetration Testing Labs (TryHackMe)
+</li>
+<li class="flex items-center gap-2">
+<span class="text-[#00ff9c]">›</span> Web Application Security
+</li>
+<li class="flex items-center gap-2">
+<span class="text-[#00ff9c]">›</span> Malware Analysis Fundamentals
+</li>
+<li class="flex items-center gap-2">
+<span class="text-[#00ff9c]">›</span> Network Security & Traffic Analysis
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#050505]">
+<div class="max-w-6xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-12 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> Technical_Skills
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="skills-container">
+<!-- Skills loaded dynamically -->
+</div>
+</div>
+</div>
+</section>
+
+<!-- TryHackMe Labs Section -->
+<section id="labs" class="py-20 px-4 sm:px-6 lg:px-8">
+<div class="max-w-6xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-4 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> TryHackMe_Labs
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="mb-8 flex items-center gap-4 text-sm font-mono">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-green-500"></div>
+<span class="text-gray-400">Completed</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+<span class="text-gray-400">In Progress</span>
+</div>
+</div>
+
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-[#1a1a1a] text-gray-500 font-mono text-sm">
+<th class="pb-4 pl-4">Room Name</th>
+<th class="pb-4">Category</th>
+<th class="pb-4">Difficulty</th>
+<th class="pb-4">Status</th>
+<th class="pb-4 pr-4">Completed</th>
+</tr>
+</thead>
+<tbody id="labs-table-body" class="font-mono text-sm">
+<!-- Labs loaded dynamically -->
+</tbody>
+</table>
+</div>
+
+<div id="labs-loading" class="text-center py-12 text-gray-500">
+<div class="inline-block animate-spin mr-2">
+<i data-lucide="loader-2" class="w-5 h-5"></i>
+</div>
+Loading labs data...
+</div>
+</div>
+</div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#050505]">
+<div class="max-w-6xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-12 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> Security_Projects
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-container">
+<!-- Projects loaded dynamically -->
+</div>
+
+<div id="projects-loading" class="text-center py-12 text-gray-500">
+<div class="inline-block animate-spin mr-2">
+<i data-lucide="loader-2" class="w-5 h-5"></i>
+</div>
+Loading projects...
+</div>
+</div>
+</div>
+</section>
+
+<!-- Certificates Section -->
+<section id="certificates" class="py-20 px-4 sm:px-6 lg:px-8">
+<div class="max-w-6xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-12 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> Certifications
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="certificates-container">
+<!-- Certificates loaded dynamically -->
+</div>
+
+<div id="certificates-loading" class="text-center py-12 text-gray-500">
+<div class="inline-block animate-spin mr-2">
+<i data-lucide="loader-2" class="w-5 h-5"></i>
+</div>
+Loading certificates...
+</div>
+</div>
+</div>
+</section>
+
+<!-- Achievements Section -->
+<section id="achievements" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#050505]">
+<div class="max-w-6xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-12 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> Achievements
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="space-y-4" id="achievements-container">
+<!-- Achievements loaded dynamically -->
+</div>
+
+<div id="achievements-loading" class="text-center py-12 text-gray-500">
+<div class="inline-block animate-spin mr-2">
+<i data-lucide="loader-2" class="w-5 h-5"></i>
+</div>
+Loading achievements...
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 px-4 sm:px-6 lg:px-8">
+<div class="max-w-4xl mx-auto">
+<div class="fade-in">
+<h2 class="text-3xl sm:text-4xl font-bold mb-12 font-mono flex items-center gap-3">
+<span class="text-[#00ff9c]">></span> Contact_Me
+<span class="flex-1 h-px bg-gradient-to-r from-[#00ff9c]/30 to-transparent ml-4"></span>
+</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+<div class="space-y-6">
+<div class="neon-box p-6 rounded-lg">
+<h3 class="text-lg font-bold mb-4 text-white">Let's Connect</h3>
+<p class="text-gray-400 mb-6 text-sm leading-relaxed">
+I'm currently looking for cybersecurity internship opportunities. 
+Feel free to reach out if you have any questions or just want to discuss security topics.
+</p>
+
+<div class="space-y-4">
+<a href="mailto:raushan@example.com" class="flex items-center gap-3 text-gray-400 hover:text-[#00ff9c] transition-colors group">
+<div class="w-10 h-10 rounded bg-[#1a1a1a] flex items-center justify-center group-hover:bg-[#00ff9c]/10 transition-colors">
+<i data-lucide="mail" class="w-5 h-5"></i>
+</div>
+<div>
+<div class="text-xs text-gray-500">Email</div>
+<div class="text-sm">raushan@example.com</div>
+</div>
+</a>
+
+<a href="https://github.com/cyberhackshield" target="_blank" class="flex items-center gap-3 text-gray-400 hover:text-[#00ff9c] transition-colors group">
+<div class="w-10 h-10 rounded bg-[#1a1a1a] flex items-center justify-center group-hover:bg-[#00ff9c]/10 transition-colors">
+<i data-lucide="github" class="w-5 h-5"></i>
+</div>
+<div>
+<div class="text-xs text-gray-500">GitHub</div>
+<div class="text-sm">github.com/cyberhackshield</div>
+</div>
+</a>
+
+<a href="https://www.linkedin.com/in/raushan-kushwaha-57a4b9324/" target="_blank" class="flex items-center gap-3 text-gray-400 hover:text-[#00ff9c] transition-colors group">
+<div class="w-10 h-10 rounded bg-[#1a1a1a] flex items-center justify-center group-hover:bg-[#00ff9c]/10 transition-colors">
+<i data-lucide="linkedin" class="w-5 h-5"></i>
+</div>
+<div>
+<div class="text-xs text-gray-500">LinkedIn</div>
+<div class="text-sm">linkedin.com/in/raushankushwaha</div>
+</div>
+</a>
+
+<a href="https://tryhackme.com/p/raush9328 target="_blank" class="flex items-center gap-3 text-gray-400 hover:text-[#00ff9c] transition-colors group">
+<div class="w-10 h-10 rounded bg-[#1a1a1a] flex items-center justify-center group-hover:bg-[#00ff9c]/10 transition-colors">
+<i data-lucide="shield" class="w-5 h-5"></i>
+</div>
+<div>
+<div class="text-xs text-gray-500">TryHackMe</div>
+<div class="text-sm">tryhackme.com/p/raush9328</div>
+</div>
+</a>
+</div>
+</div>
+</div>
+
+<div class="terminal-window">
+<div class="terminal-header">
+<div class="terminal-dot bg-red-500"></div>
+<div class="terminal-dot bg-yellow-500"></div>
+<div class="terminal-dot bg-green-500"></div>
+<span class="ml-2 text-xs text-gray-500 font-mono">contact_form.sh</span>
+</div>
+<div class="terminal-content p-6">
+<form id="contact-form" class="space-y-4">
+<div>
+<label class="block text-xs text-gray-500 mb-1 font-mono">$ name:</label>
+<input type="text" required 
+class="w-full bg-[#0a0a0a] border border-[#333] rounded px-4 py-2 text-sm focus:border-[#00ff9c] focus:outline-none transition-colors text-white placeholder-gray-600"
+placeholder="Enter your name">
+</div>
+<div>
+<label class="block text-xs text-gray-500 mb-1 font-mono">$ email:</label>
+<input type="email" required 
+class="w-full bg-[#0a0a0a] border border-[#333] rounded px-4 py-2 text-sm focus:border-[#00ff9c] focus:outline-none transition-colors text-white placeholder-gray-600"
+placeholder="Enter your email">
+</div>
+<div>
+<label class="block text-xs text-gray-500 mb-1 font-mono">$ message:</label>
+<textarea required rows="4"
+class="w-full bg-[#0a0a0a] border border-[#333] rounded px-4 py-2 text-sm focus:border-[#00ff9c] focus:outline-none transition-colors text-white placeholder-gray-600 resize-none"
+placeholder="Type your message..."></textarea>
+</div>
+<button type="submit" class="btn-primary w-full rounded flex items-center justify-center gap-2 mt-4">
+<i data-lucide="send" class="w-4 h-4"></i>
+Send Message
+</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 px-4 border-t border-[#1a1a1a] text-center">
+<div class="max-w-6xl mx-auto">
+<p class="text-gray-500 text-sm font-mono">
+<span class="text-[#00ff9c]">©</span> 2024 Raushan Kushwaha | Built with 
+<span class="text-[#00ff9c]">Security</span> & 
+<span class="text-[#00ff9c]">Code</span>
+</p>
+</div>
+</footer>
+
+<!-- Toast Notification -->
+<div id="toast" class="fixed bottom-4 right-4 bg-[#1a1a1a] border border-[#00ff9c] text-white px-6 py-3 rounded-lg shadow-2xl transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center gap-2">
+<i data-lucide="check-circle" class="w-5 h-5 text-[#00ff9c]"></i>
+<span id="toast-message">Message sent successfully!</span>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

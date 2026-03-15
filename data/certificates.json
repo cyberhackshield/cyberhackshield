@@ -1,0 +1,31 @@
+{
+	"certificates": [
+	
+	{
+		"name": "Pre-Security Path",
+		"platform": "TryHackMe",
+		"date": "Nov 2025",
+		"image": "assets/images/pre-security.png"
+	},
+	{
+		"name": "Advent of Cyber 2025",
+		"platform": "TryHackMe",
+		"date": "Dec 2025",
+		"image": "assets/images/thm-aoc-2025.jpg"
+	},
+	{
+		"name": "Foundations of Cybersecurity",
+		"platform": "Coursera",
+		"date": "Dec 2025",
+		"image": "assets/images/coursera1.png"
+	},
+	{
+		"name": "Ethical Hacking",
+		"platform": "Coursera",
+		"date": "Oct 2025",
+		"image": "assets/images/NPTEL.png"
+	}
+	
+	
+	]
+}

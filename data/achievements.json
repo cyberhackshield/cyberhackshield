@@ -1,0 +1,19 @@
+{
+	"achievements": [
+	
+	{
+		"title": "Streak 100+ days",
+		"description": "TryHackMe 100 days streak and consistent lab solve.",
+		"date": "Feb 2026",
+		"icon": "trending-up"
+	},
+		{
+		"title": "TryHackMe Platinum League 1st place",
+		"description": "Ranked 1 in top of global learners on TryHackMe platform with consistent daily streak and 50+ rooms completed.",
+		"date": "Dec 2025",
+		"icon": "trending-up"
+	}
+	
+	
+	]
+}
