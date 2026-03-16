@@ -22,10 +22,10 @@
 		"demo": null
 	},
 	{
-		"title": "Hash Cracker",
-		"description": "High-performance offline password hash cracker supporting MD5, SHA-256, bcrypt with rainbow table and dictionary attacks.",
-		"tech": ["Python", "Hashlib", "Multiprocessing", "Redis"],
-		"github": "https://github.com/cyberhackshield/hash-cracker",
+		"title": "Brute Force Tool",
+		"description": "BruteForce Toolkit is a collection of Python-based password security tools designed for learning and practicing concepts in Cybersecurity and ethical password auditing.",
+		"tech": ["Python", "Hashlib", "itertools"],
+		"github": "https://github.com/cyberhackshield/Brute-focre-tool",
 		"demo": null
 	}
 	]
